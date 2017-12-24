@@ -42,7 +42,7 @@
 
 # 脚手架工具 vue-cli 
 * [vue-cli git 链接](https://github.com/vuejs/vue-cli)
-* 什么是 webpack?
+* 什么是 webpack? [简单了解 webpack](https://webpack.github.io/docs/what-is-webpack.html)
 
 
 
