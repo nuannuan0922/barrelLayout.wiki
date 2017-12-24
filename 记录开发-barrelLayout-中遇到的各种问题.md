@@ -3,12 +3,17 @@
 
    答：问题不合理。问题想问的是，两个项目想用两个账号提交，这时候只需要针对项目设置邮箱即可。
 
-*  [https://help.github.com/articles/changing-a-remote-s-url/](https://help.github.com/articles/changing-a-remote-s-url/)
 *  git privateKey 是怎么回事
 
    答：即 ssh-key。
 
 *  HTTP 和 SSH 有什么不同？为什么 http 也不需要密码？
+
+   1. HTTPS：不管是谁，拿到url随便clone，但是在push的时候需要验证用户名和密码；
+
+   2. SSH：clone的项目你必须是拥有者或者管理员，而且需要在clone前添加SSH Key。SSH 在push的时候，是不需要输入用户名的，如果配置SSH key的时候设置了密码，则需要输入密码的，否则直接是不需要输入密码的。
+
+   3. [https://help.github.com/articles/changing-a-remote-s-url/](https://help.github.com/articles/changing-a-remote-s-url/)
 
 # 什么是 ssh
 * [ssh 简介](https://www.ssh.com/ssh/protocol/#sec-Typical-uses-of-the-SSH-protocol)
