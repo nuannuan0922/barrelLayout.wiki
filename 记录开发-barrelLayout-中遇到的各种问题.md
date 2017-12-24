@@ -1,7 +1,13 @@
 # 有关 git 问题汇总
 *  一台电脑同时登陆存在两个git账号时怎么切换使用？
+
+   答：问题不合理。问题想问的是，两个项目想用两个账号提交，这时候只需要针对项目设置邮箱即可。
+
 *  [https://help.github.com/articles/changing-a-remote-s-url/](https://help.github.com/articles/changing-a-remote-s-url/)
 *  git privateKey 是怎么回事
+
+   答：即 ssh-key。
+
 *  HTTP 和 SSH 有什么不同？为什么 http 也不需要密码？
 
 # 什么是 ssh
@@ -9,12 +15,19 @@
 # 生成私钥
 * [生成私钥文档](https://kb.iu.edu/d/aews)
 * [把私钥添加到git仓库](https://www.cnblogs.com/Zing/p/5799726.html)
-# git/gitlab/github
+# git / gitlab / github
 * [What's the difference between Git, GitLab and GitHub ](https://collab.sesync.org/sites/support/Frequently%20Asked%20Questions/What%27s%20the%20difference%20between%20Git,%20GitLab%20and%20GitHub.aspx)
-* 解决 contribution 中不显示的问题[有关提交邮箱地址](https://help.github.com/articles/about-commit-email-addre_s_/)[给github添加邮箱，可解决贡献值显示问题](https://help.github.com/articles/adding-an-email-address-to-your-gith_ub-account/)
+* 解决 contribution 中不显示的问题
+
+  [有关提交邮箱地址](https://help.github.com/articles/about-commit-email-addre_s_/)
+
+  [给github添加邮箱，可解决贡献值显示问题](https://help.github.com/articles/adding-an-email-address-to-your-gith_ub-account/)
+
 * 解决不同项目用不同账号提交的问题
-[点击这里-英文](https://help.github.com/articles/setting-your-commit-email-address-in-git/)
-[点击这里-中文](https://www.jianshu.com/p/d3f80a1246d6)
+
+  [点击这里-英文](https://help.github.com/articles/setting-your-commit-email-address-in-git/)
+
+  [点击这里-中文](https://www.jianshu.com/p/d3f80a1246d6)
 
 
 
