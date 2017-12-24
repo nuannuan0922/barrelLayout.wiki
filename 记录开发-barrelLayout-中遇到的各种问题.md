@@ -15,6 +15,12 @@
 
    3. [https://help.github.com/articles/changing-a-remote-s-url/](https://help.github.com/articles/changing-a-remote-s-url/)
 
+   4. [git之https或http方式设置记住用户名和密码的方法](https://www.cnblogs.com/wish123/p/3937851.html)
+
+   5. [在mac中自动保存git用户名与密码如此简单](http://blog.csdn.net/helin916012530/article/details/49257025)
+
+   6. [Mac下Git清除之前保存的密码](http://blog.csdn.net/sliz/article/details/46582425)
+
 # 什么是 ssh
 * [ssh 简介](https://www.ssh.com/ssh/protocol/#sec-Typical-uses-of-the-SSH-protocol)
 # 生成私钥
