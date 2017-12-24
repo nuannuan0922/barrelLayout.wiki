@@ -9,8 +9,11 @@
 # 生成私钥
 * [生成私钥文档](https://kb.iu.edu/d/aews)
 * [把私钥添加到git仓库](https://www.cnblogs.com/Zing/p/5799726.html)
-# git vs gitlab vs github
+# git/gitlab/github
 * [What's the difference between Git, GitLab and GitHub ](https://collab.sesync.org/sites/support/Frequently%20Asked%20Questions/What%27s%20the%20difference%20between%20Git,%20GitLab%20and%20GitHub.aspx)
+* 解决 contribution 中不显示的问题[有关提交邮箱地址](https://help.github.com/articles/about-commit-email-addre_s_/)[给github添加邮箱，可解决贡献值显示问题](https://help.github.com/articles/adding-an-email-address-to-your-gith_ub-account/)
+* 解决不同项目用不同账号提交的问题
+[点击这里](https://help.github.com/articles/setting-your-commit-email-address-in-git/)
 
 
 
